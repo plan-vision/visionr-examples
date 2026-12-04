@@ -43,6 +43,7 @@
                 "enabled": true,
                 "protocol": "openai_chat_completions",
                 "endpoint": "https://api.melious.ai/v1",
+                "apiKey": "AES@WpfdAYz5JZ1Id6Gu9gkGHxECAxdPeOPILgHWykPHYNGDzWsfX6XACC2+jFzjQNif4dAFSQQSwVuw0cHLPxLKn250ppf2r/TEevTuMXRC9MxDO/txbFWmJ7+YL0HJNuyDyLh61vZwrcTtsk74daMJ5MesA9ckh7F3gs4C2E+PTfgEZDf9Y2wJo5CPv9HghIXm",
                 "model": "deepseek-v4.1-flash",
                 "contextWindowTokens": 1048576,
                 "reviewValidPreprocessing": true,
