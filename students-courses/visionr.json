@@ -37,27 +37,19 @@
     "ai": {
         "enabled": true,
         "nlSearchModel": "cypher-ri:serverless",
-        "defaultConnection": "deepseek-v4.1-flash-1017",
+        "defaultConnection": "deepseek-v4.1-flash",
         "connections": {
-            "deepseek-v4.1-flash-1017": {
+            "deepseek-v4.1-flash": {
                 "enabled": true,
                 "protocol": "openai_chat_completions",
-                "endpoint": "https://openrouter.ai/api/v1",
-                "apiKey": "AES@WpfdA5u4fp00OPLUsFxWV0EAU25IUNLpI0uOo0rUGNGAmApNJa6YQ2u+hEniQaaPivh7GyU9wF7qkcetK0bp52ADiqKW9YvnZaabeHbmT9Fto9hgIYvDK0U",
-                "model": "deepseek/deepseek-v4.1-flash-1017",
+                "endpoint": "https://api.melious.ai/v1",
+                "model": "deepseek-v4.1-flash",
                 "contextWindowTokens": 1048576,
                 "reviewValidPreprocessing": true,
                 "reasoningEnabled": false,
                 "temperature": 0.2,
                 "parallelism": 4,
-                "timeoutSeconds": 120,
-                "provider": {
-                    "require_parameters": true,
-                    "max_price": {
-                        "prompt": 1,
-                        "completion": 2
-                    }
-                }
+                "timeoutSeconds": 120
             },
             "cypher-ri": {
                 "enabled": true,
